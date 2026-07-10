@@ -1,0 +1,12 @@
+dolphin.webp|Dolphin|Whale
+whale.jpg|Whale|Dolphin
+turtle.jpg|Turtle|Shark
+octopus.webp|Octopus|Whale
+shark.webp|Shark|Dolphin
+dolphin.webp|Dolphin|Octopus
+squid.webp|Squid|Octopus
+sealion.webp|Sea Lion|Otter
+jellyfish.webp|Jellyfish|Fish
+seahorse.webp|Seahorse|Horse
+pufferfish.jpg|Pufferfish|Clownfish
+clownfish.jpg|Clownfish|Pufferfish
